@@ -1,0 +1,20 @@
+# Arquivos de Compilação (Binários e Objetos)
+bomb_sim
+*.o
+
+# Arquivos Temporários e de Backup
+*~
+*.swp
+*.tmp
+
+# Configurações de IDE/Editor (VS Code, etc)
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos compactados (para evitar commitar o zip da entrega dentro dele mesmo)
+*.zip
